@@ -2,6 +2,8 @@
 
 Encoding and decoding code accompanying the paper.
 
+This code accompanies a manuscript in preparation (not yet published; title, authors and journal to be added upon publication).
+
 Raw sequencing data are deposited in the NCBI Sequence Read Archive under BioProject [**PRJNA1522504**](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1522504) (15 runs).
 
 ---
@@ -86,3 +88,7 @@ Supported datasets: `Sheet`, `mp3`, `girl`, `game`, `S-K`, `S-E`, `S-I`, `H-K`, 
 Sequence selection during encoding used the `RNAfold` executable from ViennaRNA 2.5.0.
 
 ---
+
+## Citation
+
+A citation will be added once the manuscript is published. *(To be updated upon publication.)*
