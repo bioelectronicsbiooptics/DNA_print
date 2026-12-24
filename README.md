@@ -13,6 +13,7 @@ Raw sequencing data are deposited in the NCBI Sequence Read Archive under BioPro
 ```
 encoding/    digital file  ->  150-nt oligonucleotides
 decoding/    NGS reads     ->  reconstructed file
+source_data/ analysis code for the plotted values (Fig. 2B–G, 3B, 4C)
 ```
 
 ---
